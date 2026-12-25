@@ -1,6 +1,14 @@
-# Pingski
+<h1>
+  <a name="pingski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/pingski-compact.jpg">
+    <img src="docs/brand/pingski.jpg" width="100%" alt="Pingski — A tap on the shoulder.">
+  </picture>
+</h1>
 
 A tiny macOS daemon that turns HTTP requests into native notifications.
+
+[**Install**](#install) · [Usage](#usage) · [API](#api) · [Limitations](#limitations)
 
 ```sh
 curl -X POST localhost:7464/notify -H 'Content-Type: application/json' -d '{
